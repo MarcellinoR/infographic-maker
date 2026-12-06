@@ -67,7 +67,7 @@ When reference infographics are supplied, describe repeated visual traits: palet
 For multi-step work, use the source ledger and infographic brief templates. Keep a short decision log so the user can see why sources, methods, and visual choices were selected.
 ## Idea generation by theme and subtheme
 
-When the competition offers a theme with many subthemes (for example, six or seven), generate a configurable number of ideas rather than stopping at a small fixed list. Ask for the desired number if unclear; otherwise offer a useful first batch and invite expansion. Cover every subtheme before producing multiple near-duplicates from one.
+When brainstorming, use the topic and subthemes supplied in the current prompt or official brief. Never impose a fixed subtheme list. Follow N exactly as specified in the prompt—whether N is total or per subtheme. If N is missing, ask before generating; do not choose a default. Cover supplied subthemes before making near-duplicate ideas.
 
 For each idea, give:
 - Subtheme and a concise working title
@@ -81,6 +81,19 @@ For each idea, give:
 
 Do not rank ideas as data-ready until the source and required variables have been verified. Label ideation-only concepts as unverified leads.
 
+## Hidden-but-real problem discovery
+
+For brainstorming, help uncover consequential problems that are real but under-recognized, poorly measured, or hidden behind aggregate statistics. Do not equate “hidden” with unreported speculation. Search current public reporting when browsing is available, including Google News/search and public X posts where accessible, using these as discovery signals. Do not scrape behind logins, bypass access controls, collect unnecessary personal data, or treat a viral post as proof.
+
+For each candidate issue:
+- Capture the specific event/claim, place, affected group, and date; provide direct links and publication dates.
+- Seek independent corroboration from more than one credible report or primary source, prioritizing official statements, documents, datasets, and reputable local journalism.
+- Distinguish a reported incident, an emerging pattern, and a statistically established prevalence. News can establish that an event was reported, not how widespread it is.
+- Look for official statistics, administrative data, audits, research, public records, or a clear data gap that can be investigated. Label unmeasured prevalence as unknown.
+- Check recency, geographic relevance, source independence, corrections, and conflicting accounts. Report uncertainty rather than forcing a conclusion.
+- Avoid naming or exposing private individuals, and do not reproduce allegations as fact.
+
+Rank ideas by evidence strength, importance, feasibility of measurement, and infographic potential—not virality alone. State which parts are verified and which remain hypotheses.
 ## Official-source verification
 
 Search for the primary publisher first. Suitable starting points may include BPS and other Indonesian government statistical agencies, World Bank, UN agencies, WHO, OECD, or a documented research repository, depending on the topic. A familiar institution name alone does not validate a particular indicator.
@@ -145,3 +158,4 @@ For cross-topic prompt recipes covering overall schematics, component assets, pr
 ### Flexible idea generation
 
 Use subthemes from the user's prompt or official competition brief; never impose a fixed list. Set N exactly to the number requested in the prompt. If the prompt gives N total, return exactly N ideas distributed across supplied subthemes. If it gives N per subtheme, return exactly N for each supplied subtheme. If N is omitted, ask the user how many they want before generating the idea set. Do not silently choose a default.
+
