@@ -156,3 +156,7 @@ If the user does not provide a competition-specific list, use this editable star
 8. Kesehatan
 
 These are defaults, not a claim about any competition's official categories. Replace or expand them when the user supplies the actual theme/subtheme list. The user may request any number of ideas per subtheme; keep one idea per row in the idea-bank template and mark data feasibility only after checking candidate sources.
+
+### Flexible idea generation
+
+Use the subthemes and topics supplied in the user's prompt or official competition brief. Do not assume or impose a fixed default list. If no subthemes are supplied, ask for them when necessary or brainstorm across the user-provided umbrella theme, clearly labeling the scope. Generate the requested number of ideas and distribute them across the supplied subthemes before producing near-duplicates.

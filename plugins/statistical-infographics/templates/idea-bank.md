@@ -2,7 +2,7 @@
 
 **Competition / edition:**
 **Official umbrella theme:**
-**Subthemes:** use the competition's list; if none is supplied, see `default-subthemes.md`.
+**Subthemes (copy from the current brief or user prompt):**
 **Audience:**
 **Requested idea count (total or per subtheme):**
 **Geography / population:**
