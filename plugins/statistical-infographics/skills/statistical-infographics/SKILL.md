@@ -141,3 +141,18 @@ If image generation is available and requested, generate the overall schematic f
 ## Reusable cross-topic prompt examples
 
 For cross-topic prompt recipes covering overall schematics, component assets, process sequences, site context, before/intervention/outcome comparisons, implementation stages, final infographic layout, and a shared style block, use `templates/reusable-visual-prompts.md`. Treat bracketed text as fields to fill from verified project evidence. These are reusable scaffolds, not one-click prompts: remove irrelevant sections and do not invent missing facts.
+
+### Default idea-generation subthemes
+
+If the user does not provide a competition-specific list, use this editable starter bank and consider every subtheme before repeating ideas:
+
+1. Pendidikan
+2. Teknologi
+3. Sosial
+4. Ekonomi
+5. Lingkungan
+6. Energi Terbarukan
+7. Urban Planning
+8. Kesehatan
+
+These are defaults, not a claim about any competition's official categories. Replace or expand them when the user supplies the actual theme/subtheme list. The user may request any number of ideas per subtheme; keep one idea per row in the idea-bank template and mark data feasibility only after checking candidate sources.
