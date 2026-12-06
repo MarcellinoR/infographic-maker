@@ -1,0 +1,13 @@
+{
+  "name": "statistical-infographics",
+  "version": "0.1.0",
+  "description": "Plan and create compelling, rigorous statistical infographics from evidence.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "StatViz Studio",
+    "shortDescription": "From question and data to a clear, competition-ready infographic.",
+    "longDescription": "Guided workflows for competition briefs, data sourcing, statistical analysis, narrative writing, infographic storyboards, and rigorous visual review.",
+    "category": "Education",
+    "capabilities": ["Read", "Write"]
+  }
+}
